@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacta con un asesor | Prestige Motors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css.css">
+</head>
+<body id="inicio">
+
+  <header>
+    <a href="index.html" class="logo"><img src="img/LogoMetalFondoA6AEB0.jpg" alt="Prestige Motors"></a>
+    <nav aria-label="Principal">
+      <a href="index.html">Compra Online</a>
+      <a href="test-drive.html">Test Drive</a>
+      <a href="AutoSubasta.html">AutoSubasta</a>
+      <a href="contacto.html" class="btn-asesor" aria-current="page">Contactar asesor</a>
+    </nav>
+  </header>
+
+  <section class="contacto-hero">
+    <div class="contacto-hero-texto">
+      <p class="sobretitulo">TU PRÓXIMO AUTO TE ESPERA</p>
+      <h1>Contacta con un asesor</h1>
+      <p class="bajada">Estamos aquí para ayudarte a encontrar el vehículo ideal para ti. Completa el formulario y uno de nuestros asesores se pondrá en contacto contigo lo antes posible.</p>
+    </div>
+  </section>
+
+  <main class="contacto">
+    <section class="contacto-form" aria-labelledby="t-form">
+      <h2 id="t-form">Solicita atención de un asesor</h2>
+
+      <form id="form-contacto" action="#" method="post" novalidate>
+        <div class="contacto-fila">
+          <div class="campo">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese tu nombre" maxlength="60" required>
+          </div>
+          <div class="campo">
+            <label for="apellido">Apellido *</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido" maxlength="60" required>
+          </div>
+        </div>
+
+        <div class="contacto-fila">
+          <div class="campo">
+            <label for="telefono">Teléfono */ Celular*</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu número de celular" maxlength="16" required>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@gmail.com" maxlength="120">
+          </div>
+        </div>
+
+        <div class="contacto-fila">
+          <div class="campo">
+            <label for="motivo">¿En qué podemos ayudarte?</label>
+            <select id="motivo" name="motivo" required>
+              <option value="COMPRAR_VEHICULO" selected>Comprar vehículo</option>
+              <option value="VENDER_VEHICULO">Vender vehículo</option>
+              <option value="TEST_DRIVE">Agendar test drive</option>
+              <option value="SUBASTA">AutoSubasta</option>
+              <option value="SERVICIO_POSTVENTA">Servicio postventa</option>
+              <option value="OTRO">Otro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="vehiculo">Vehículo de interés</label>
+            <input type="text" id="vehiculo" name="vehiculo" placeholder="Mazada rx7" maxlength="120">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje adicional (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="3" maxlength="1000" placeholder="Cuéntanos qué necesitas"></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar contacto-enviar">Enviar solicitud</button>
+        <p id="mensaje-contacto" class="mensaje-form" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contacto-separador" aria-hidden="true"><span>o</span></div>
+
+      <div class="asesor-selector-wrap">
+        <button type="button" id="btn-seleccionar-asesor" class="btn-secundario-asesor" aria-expanded="false" aria-controls="panel-asesor">
+          Seleccionar asesor
+        </button>
+
+        <div id="panel-asesor" class="panel-asesor" hidden>
+          <div class="campo">
+            <label for="select-asesor">Asesor disponible</label>
+            <select id="select-asesor">
+              <option value="" selected>-- Selecciona un asesor --</option>
+              <option value="carlos">Carlos Mendoza</option>
+              <option value="lucia">Lucía Fernández</option>
+              <option value="mateo">Mateo Paredes</option>
+              <option value="valeria">Valeria Quispe</option>
+              <option value="sebastian">Sebastián Torres</option>
+            </select>
+          </div>
+
+          <div class="contacto-fila">
+            <div class="campo">
+              <label for="asesor-telefono">Teléfono</label>
+              <input type="text" id="asesor-telefono" readonly placeholder="Seleccionar asesor para mostrar teléfono">
+            </div>
+            <div class="campo">
+              <label for="asesor-gmail">Gmail</label>
+              <input type="text" id="asesor-gmail" readonly placeholder="Seleccionar asesor para mostrar Gmail">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto-otros" aria-labelledby="t-otros">
+      <h2 id="t-otros">También puedes contactarnos por:</h2>
+      <div class="contacto-canales">
+        <a class="canal" href="tel:+51324321321">
+          <span class="canal-icono" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          </span>
+          <span class="canal-info">
+            <strong>Llámanos</strong>
+            <span class="canal-sub">Atención telefónica Directa</span>
+            <span class="canal-dato">+51 324 321 321</span>
+            <span class="canal-sub">Lun - Domingo 8:00a.m . 8:00 p.m</span>
+          </span>
+        </a>
+
+        <a class="canal" href="https://wa.me/51324678234" target="_blank" rel="noopener">
+          <span class="canal-icono" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="canal-info">
+            <strong>WhatsApp</strong>
+            <span class="canal-sub">Chatea con un asesor ahora</span>
+            <span class="canal-dato">+51 324 678 234</span>
+            <span class="canal-sub">Respuesta inmediata</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#inicio" class="volver">
+      <span aria-hidden="true">↑</span>
+      Volver arriba
+    </a>
+
+    <div class="footer-cols">
+      <div>
+        <h5>Postventa</h5>
+        <a href="registro.html">Auto Spa</a>
+        <a href="registro.html">Boutique</a>
+        <a href="registro.html">Accesorios</a>
+        <a href="registro.html">Garantía</a>
+        <a href="registro.html">Servicios mecánicos</a>
+      </div>
+      <div>
+        <h5>Marcas asociadas</h5>
+        <a href="https://www.porsche.com/international/">Porsche</a>
+        <a href="https://www.chevrolet.com.pe/">Chevrolet</a>
+        <a href="https://www.audi.com/en">Audi</a>
+        <a href="https://www.mercedes-benz.com.pe/">Mercedes-benz</a>
+        <a href="https://www.mclaren.com/">Mclaren</a>
+        <a href="https://www.mitsubishi-motors.com.pe/">Mitsubishi</a>
+      </div>
+      <div>
+        <h5>Trabaja con nosotros</h5>
+        <a href="#">Empleos</a>
+        <a href="#">Sostenibilidad</a>
+        <a href="#">Logros empresariales</a>
+      </div>
+    </div>
+
+    <p class="copy">© 2026 Prestige Motors Latin America, Inc.</p>
+
+    <div class="footer-base">
+      <div class="legales">
+        <a href="#">Políticas y privacidad</a>
+        <a href="#">Libro de reclamaciones</a>
+        <a href="#">Preferencias de Cookies</a>
+      </div>
+      <div class="redes">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Envío al backend: POST /api/contactos ----
+    const form = document.getElementById("form-contacto");
+    const mensaje = document.getElementById("mensaje-contacto");
+    const boton = form.querySelector(".btn-enviar");
+
+    // Si llegas desde detalle.html?vehiculo=... el vehículo viene rellenado
+    const vehiculoUrl = new URLSearchParams(location.search).get("vehiculo");
+    if (vehiculoUrl) form.vehiculo.value = vehiculoUrl;
+
+    function mostrar(texto, tipo) {
+      mensaje.textContent = texto;
+      mensaje.className = "mensaje-form " + tipo;
+    }
+
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      const datos = Object.fromEntries(new FormData(form));
+
+      boton.disabled = true;
+      try {
+        const resp = await fetch("/api/contactos", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(datos)
+        });
+        const cuerpo = await resp.json().catch(() => ({}));
+        if (resp.ok) {
+          mostrar("¡Solicitud enviada! Tu código es " + cuerpo.codigo + ". Un asesor se pondrá en contacto contigo lo antes posible.", "ok");
+          form.reset();
+        } else if (cuerpo.errores) {
+          mostrar(Object.values(cuerpo.errores).join(" · "), "error");
+        } else {
+          mostrar(cuerpo.mensaje || "No se pudo enviar la solicitud.", "error");
+        }
+      } catch (err) {
+        mostrar("No se pudo conectar con el servidor. Verifica que Spring Boot esté encendido.", "error");
+      } finally {
+        boton.disabled = false;
+      }
+    });
+
+    // ---- Selector desplegable de asesor ----
+    const asesores = {
+      carlos:    { telefono: "+51 987 654 321", gmail: "carlos.mendoza.pm@gmail.com" },
+      lucia:     { telefono: "+51 945 218 730", gmail: "lucia.fernandez.pm@gmail.com" },
+      mateo:     { telefono: "+51 912 340 876", gmail: "mateo.paredes.pm@gmail.com" },
+      valeria:   { telefono: "+51 998 412 509", gmail: "valeria.quispe.pm@gmail.com" },
+      sebastian: { telefono: "+51 963 704 182", gmail: "sebastian.torres.pm@gmail.com" }
+    };
+
+    const btnAsesor = document.getElementById("btn-seleccionar-asesor");
+    const panelAsesor = document.getElementById("panel-asesor");
+    const selectAsesor = document.getElementById("select-asesor");
+    const inputTelAsesor = document.getElementById("asesor-telefono");
+    const inputGmailAsesor = document.getElementById("asesor-gmail");
+
+    btnAsesor.addEventListener("click", () => {
+      const abierto = !panelAsesor.hidden;
+      panelAsesor.hidden = abierto;
+      btnAsesor.setAttribute("aria-expanded", String(!abierto));
+    });
+
+    selectAsesor.addEventListener("change", () => {
+      const elegido = asesores[selectAsesor.value];
+      inputTelAsesor.value = elegido ? elegido.telefono : "";
+      inputGmailAsesor.value = elegido ? elegido.gmail : "";
+    });
+  </script>
+</body>
+</html>

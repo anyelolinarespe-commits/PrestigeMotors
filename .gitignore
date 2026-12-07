@@ -1,0 +1,17 @@
+# Compilados de Maven (se regeneran con mvn package / spring-boot:run)
+target/
+
+# Archivos subidos por los usuarios (licencias y firmas de test-drive)
+uploads/
+
+# Configuración de IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
